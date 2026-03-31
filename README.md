@@ -1,2 +1,10 @@
-# trabalho-git-github
- Atividade prática de versionamento com Git e GitHub
+# Gerência de Configuração e Controle de Versão
+
+Repositório criado para a Atividade Integradora da disciplina de Gerência de Configuração e Controle de Versão — UniFil.
+
+## Objetivo
+Demonstrar na prática um fluxo completo de versionamento distribuído utilizando Git e GitHub, incluindo criação de branches, commits temáticos, merge e resolução de conflitos.
+
+## Tecnologias
+- Git
+- GitHub
