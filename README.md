@@ -8,3 +8,6 @@ Demonstrar na prática um fluxo completo de versionamento distribuído utilizand
 ## Tecnologias
 - Git
 - GitHub
+
+## Arquivos
+- `feature-commit.md` — Primeiro commit realizado no repositório via git
