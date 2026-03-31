@@ -11,3 +11,4 @@ Demonstrar na prática um fluxo completo de versionamento distribuído utilizand
 
 ## Arquivos
 - `README.md` — documentação principal do repositório
+- `feature-commit.md` — Primeiro commit realizado no repositório via git
